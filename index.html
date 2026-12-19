@@ -3,271 +3,229 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abraham Franco — Short documentaries for organizations</title>
-<meta name="description" content="Short documentaries about the person your community already loves and nobody has filmed yet.">
-<style>
-:root{
-  --ink:#1c1b19; --muted:#6b6862; --faint:#94908a;
-  --line:#e0dcd4; --line-strong:#c8c3b9;
-  --bg:#fbfaf7; --panel:#f4f2ed; --accent-bg:#f0ede4; --accent-line:#2f2c27;
-  --max:660px;
+<title>Abraham Franco | Documentary filmmaker in Midland, Texas</title>
+<meta name="description" content="Abraham Franco is a documentary filmmaker in Midland, Texas. He makes short story films for businesses, nonprofits and schools across the Permian Basin.">
+<link rel="canonical" href="https://abrahamfranco.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Abraham Franco">
+<meta property="og:title" content="Abraham Franco | Documentary filmmaker in Midland, Texas">
+<meta property="og:description" content="Abraham Franco is a documentary filmmaker in Midland, Texas. He makes short story films for businesses, nonprofits and schools across the Permian Basin.">
+<meta property="og:url" content="https://abrahamfranco.com/">
+<meta property="og:image" content="https://abrahamfranco.com/assets/images/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logos/Website_logo_transparent_optimized.png">
+<link rel="stylesheet" href="site.css?v=20261219">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://abrahamfranco.com/#abraham",
+      "name": "Abraham Franco",
+      "jobTitle": "Documentary filmmaker",
+      "url": "https://abrahamfranco.com/about.html",
+      "email": "mailto:info@abrahamfranco.com",
+      "telephone": "+1-432-234-8828",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Midland",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "The University of Texas at Austin"
+      },
+      "knowsLanguage": [
+        "English",
+        "Spanish"
+      ],
+      "knowsAbout": [
+        "Documentary film",
+        "Customer story videos",
+        "Nonprofit impact films",
+        "Video production",
+        "Storytelling"
+      ],
+      "workLocation": {
+        "@type": "Place",
+        "name": "Midland, Texas"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://abrahamfranco.com/#business",
+      "name": "Abraham Franco, Documentary Filmmaker",
+      "url": "https://abrahamfranco.com/",
+      "description": "Short documentary films for businesses, nonprofits and schools in Midland, Odessa and the Permian Basin.",
+      "founder": {
+        "@id": "https://abrahamfranco.com/#abraham"
+      },
+      "email": "info@abrahamfranco.com",
+      "telephone": "+1-432-234-8828",
+      "image": "https://abrahamfranco.com/assets/images/og-default.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Midland",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Midland, Texas"
+        },
+        {
+          "@type": "City",
+          "name": "Odessa, Texas"
+        },
+        {
+          "@type": "Place",
+          "name": "Permian Basin"
+        }
+      ],
+      "knowsLanguage": [
+        "English",
+        "Spanish"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://abrahamfranco.com/#site",
+      "url": "https://abrahamfranco.com/",
+      "name": "Abraham Franco",
+      "publisher": {
+        "@id": "https://abrahamfranco.com/#abraham"
+      }
+    }
+  ]
 }
-*{box-sizing:border-box}
-body{
-  margin:0; background:var(--bg); color:var(--ink);
-  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
-  -webkit-font-smoothing:antialiased;
-}
-.wrap{max-width:var(--max); margin:0 auto; padding:0 24px}
-h1,h2,.voice{font-family:Georgia,"Times New Roman",serif; font-weight:400}
-
-/* nav */
-nav{border-bottom:1px solid var(--line)}
-nav .wrap{display:flex; justify-content:space-between; align-items:center; padding-top:18px; padding-bottom:18px}
-.mark{font-family:Georgia,serif; font-size:17px; color:var(--ink); text-decoration:none}
-.links a{color:var(--muted); text-decoration:none; font-size:14px; margin-left:20px}
-.links a:hover{color:var(--ink)}
-
-/* hero */
-.hero{text-align:center; padding:52px 0 26px}
-h1{font-size:38px; line-height:1.2; margin:0 0 14px}
-.sub{color:var(--muted); font-size:17px; margin:0 auto; max-width:440px}
-
-/* film */
-.film{padding-bottom:10px}
-.frame{position:relative; padding-bottom:56.25%; height:0; border:1px solid var(--line); border-radius:6px; overflow:hidden; background:#000}
-.frame iframe{position:absolute; top:0; left:0; width:100%; height:100%; border:0}
-.cap{text-align:center; color:var(--faint); font-size:14px; margin:12px 0 0}
-
-/* proof */
-.proof{border-top:1px solid var(--line); border-bottom:1px solid var(--line); margin-top:34px; padding:22px 0}
-.proof p{margin:0; text-align:center; color:var(--muted); font-size:15.5px}
-.proof a{color:var(--ink)}
-
-section{padding:44px 0; border-bottom:1px solid var(--line)}
-h2{font-size:24px; margin:0 0 18px}
-.lede{color:var(--muted); margin:-8px 0 20px}
-
-/* three options */
-.opts{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
-.opt{background:var(--panel); border-radius:6px; padding:18px}
-.opt.pick{background:var(--accent-bg); border:2px solid var(--accent-line); padding:16px}
-.opt h3{font-size:15px; margin:0 0 6px; font-weight:600}
-.opt p{margin:0; font-size:14.5px; color:var(--muted); line-height:1.55}
-.opt.pick p{color:var(--ink)}
-
-/* tiers */
-.tier{border:1px solid var(--line-strong); border-radius:6px; padding:22px}
-.tier.flag{border:2px solid var(--accent-line)}
-.tier-head{display:flex; justify-content:space-between; align-items:baseline; gap:16px; margin-bottom:10px}
-.tier-name{font-size:18px; font-weight:600}
-.tier-price{font-size:18px; font-weight:600; white-space:nowrap}
-.tier p{margin:0 0 12px; color:var(--muted); font-size:15.5px}
-.tier .fine{font-size:14px; color:var(--faint); margin:0}
-.btn{display:inline-block; border:1px solid var(--accent-line); border-radius:4px; padding:11px 24px; font-size:15px; color:var(--ink); text-decoration:none}
-.btn:hover{background:var(--accent-line); color:var(--bg)}
-.pair{display:grid; grid-template-columns:1.9fr 1fr; gap:14px; align-items:start}
-.anchor{border:1px solid var(--line); border-radius:6px; padding:20px}
-.anchor h3{font-size:15px; margin:0 0 7px; font-weight:600}
-.anchor p{font-size:14.5px; color:var(--muted); margin:0 0 7px}
-.anchor .fine{font-size:14px; color:var(--faint); margin:0}
-
-/* the year */
-.year{margin:0; padding:0; list-style:none; border-top:1px solid var(--line)}
-.year li{display:grid; grid-template-columns:120px 1fr; gap:16px; padding:14px 0; border-bottom:1px solid var(--line)}
-.year .when{font-size:14px; font-weight:600; padding-top:1px}
-.year .what{font-size:15.5px; color:var(--muted)}
-.year .what strong{color:var(--ink); font-weight:600}
-.tease{margin:22px 0 0; font-family:Georgia,serif; font-size:17px; line-height:1.55}
-
-/* steps */
-.steps{display:grid; grid-template-columns:repeat(4,1fr); gap:18px}
-.step h3{font-size:15px; margin:0 0 5px; font-weight:600}
-.step p{margin:0; font-size:14px; color:var(--muted); line-height:1.5}
-
-/* quote */
-blockquote{font-family:Georgia,serif; font-size:26px; line-height:1.45; text-align:center; max-width:540px; margin:0 auto}
-.attrib{color:var(--muted); font-size:14.5px; margin:14px 0 0; text-align:center}
-
-.bio p{margin:0; color:var(--muted); font-size:15.5px}
-
-/* close */
-.close{text-align:center; padding:58px 0; border-bottom:0}
-.close h2{font-size:27px; line-height:1.3; margin:0 0 10px}
-.close p{color:var(--muted); margin:0 0 22px}
-
-footer{border-top:1px solid var(--line); padding:26px 0; color:var(--faint); font-size:14px}
-footer .wrap{display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px}
-footer a{color:var(--faint)}
-
-@media (max-width:640px){
-  h1{font-size:30px}
-  .opts,.steps,.pair{grid-template-columns:1fr}
-  .year li{grid-template-columns:1fr; gap:2px}
-  blockquote{font-size:22px}
-  .links a{margin-left:14px; font-size:13px}
-  .mark{font-size:15px}
-  section{padding:34px 0}
-}
-@media (max-width:380px){
-  nav .wrap{flex-direction:column; gap:8px}
-  .links a{margin:0 8px}
-}
-</style>
+</script>
 </head>
 <body>
-
-<nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-nav">
   <div class="wrap">
-    <a class="mark" href="/">Abraham Franco</a>
-    <span class="links">
-      <a href="/">Home</a>
-      <a href="blessed-corner.html">The Blessed Corner</a>
+    <a class="brand" href="index.html">Abraham Franco<small>Documentary filmmaker &middot; Midland, Texas</small></a>
+    <nav class="menu" aria-label="Main">
+      <a href="stories.html">Stories</a>
+      <a href="customer-story-films.html">Business Films</a>
+      <a href="nonprofit-school-films.html">Nonprofits &amp; Schools</a>
+      <a href="story-vault.html">Story Vault</a>
+      <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
-    </span>
-  </div>
-</nav>
-
-<header class="hero">
-  <div class="wrap">
-    <h1>The check clears.<br>The story stays.</h1>
-    <p class="sub">Short documentaries about the person your community already loves and nobody has filmed yet.</p>
+    </nav>
   </div>
 </header>
-
-<div class="film">
+<main id="main">
+<section class="hero">
   <div class="wrap">
+    <p class="eyebrow">Documentary filmmaker &middot; Midland, Texas</p>
+    <h1>Short documentaries that help your business become the name people find.</h1>
+    <p class="lede">I&rsquo;m Abraham Franco. I make short story films for businesses, nonprofits and schools across the Permian Basin, then put them where the people looking for you can actually find them.</p>
+    <div class="actions">
+      <a class="btn primary" href="contact.html">Start with one story</a>
+      <a class="btn ghost" href="#film">Watch The Blessed Corner</a>
+    </div>
+  </div>
+</section>
+
+<section class="tight panel" id="film">
+  <div class="wrap read center">
     <div class="frame">
-      <iframe src="https://player.vimeo.com/video/1144664034?h=3d7526e6ea" allow="fullscreen; picture-in-picture" title="The Blessed Corner"></iframe>
+      <iframe src="https://player.vimeo.com/video/1144664034?h=3d7526e6ea&amp;title=0&amp;byline=0&amp;portrait=0" allow="fullscreen; picture-in-picture" allowfullscreen title="The Blessed Corner, a short documentary by Abraham Franco" loading="lazy"></iframe>
     </div>
-    <p class="cap">The Blessed Corner &middot; 2:37 &middot; Watch this first. Everything below is just explanation.</p>
+    <p class="cap">The Blessed Corner &middot; 2:37 &middot; One crossing guard, one corner, about twenty years of good mornings.</p>
   </div>
-</div>
-
-<div class="proof">
-  <div class="wrap">
-    <p>Midland ISD posted it &mdash; 1,300+ reactions, 184 shares. Fannin Elementary posted it separately and drew 181 more. Chick-fil-A Midland shared it too. Nobody coordinated any of that. The <a href="https://www.oaoa.com/local-news/utpb-digital-officer-creates-short-documentary/" target="_blank" rel="noopener">Odessa American</a> ran a feature.</p>
-  </div>
-</div>
+</section>
 
 <section>
-  <div class="wrap">
-    <h2>Your budget has two settings</h2>
-    <div class="opts">
-      <div class="opt">
-        <h3>Spend it</h3>
-        <p>Banner, table, logo on a program. Gone by Tuesday.</p>
-      </div>
-      <div class="opt">
-        <h3>Cut it</h3>
-        <p>Defend the line. Do more with less. Again.</p>
-      </div>
-      <div class="opt pick">
-        <h3>Point it somewhere</h3>
-        <p>Same money. Something still working after the event is over.</p>
-      </div>
-    </div>
+  <div class="wrap read center">
+    <p class="eyebrow">What one short film did</p>
+    <p class="proof">Midland ISD posted it and drew 1,300+ reactions and 184 shares. Fannin Elementary posted it separately and drew 181 more. Chick-fil-A Midland shared it too. It screened at the Ector Theatre, and the <a href="https://www.oaoa.com/local-news/utpb-digital-officer-creates-short-documentary/" target="_blank" rel="noopener">Odessa American</a> ran a feature. On May 12, 2025, Midland ISD and Fannin Elementary held a Mr. Curtis Day celebration in his honor.</p>
+    <p><a class="textlink" href="blessed-corner.html">See the whole story &rarr;</a></p>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2>Start with one person</h2>
-    <p class="lede">Most people don&rsquo;t want to commission a campaign from someone they&rsquo;ve never worked with. Fair.</p>
-    <div class="tier">
-      <div class="tier-head">
-        <span class="tier-name">Test Run</span>
-        <span class="tier-price">$4,500</span>
+    <p class="eyebrow">Three ways in</p>
+    <h2>Pick the door that sounds like you.</h2>
+    <div class="grid three" style="margin-top:28px">
+      <div class="card">
+        <h3>For businesses</h3>
+        <p>Your customers already tell people why they love you. I turn that into a short film you can use everywhere, so new customers hear it before they ever call.</p>
+        <a class="textlink" href="customer-story-films.html">Business Films &rarr;</a>
       </div>
-      <p>One day on location. One short film about one person. Five finished photographs. Delivered three weeks after the shoot. Applies in full toward the $25,000 campaign.</p>
-      <p style="margin-bottom:16px"><a class="btn" href="contact.html">Start the Test Run</a></p>
-      <p class="fine">Travel billed at $0.55 per mile.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>The full campaign</h2>
-    <div class="pair">
-      <div class="tier flag">
-        <div class="tier-head">
-          <span class="tier-name">Community Impact Campaign</span>
-          <span class="tier-price">$25,000</span>
-        </div>
-        <p>The documentary. The day the community shows up, filmed as it happens, cut into a second short you can send the same week. And a printed book of what that person built, for them to keep.</p>
-        <p class="fine" style="margin-bottom:14px">Twelve months. $20,500 after a test run.</p>
-        <p style="margin:0"><a class="btn" href="contact.html">Start a conversation</a></p>
+      <div class="card">
+        <h3>For nonprofits and schools</h3>
+        <p>Show the people you serve, in their own words, and give your donors and your community a reason to share.</p>
+        <a class="textlink" href="nonprofit-school-films.html">Nonprofits &amp; Schools &rarr;</a>
       </div>
-      <div class="anchor">
-        <h3>Regional</h3>
-        <p>Multi-city, broadcast length, full distribution.</p>
-        <p class="fine">From $100,000</p>
+      <div class="card">
+        <h3>For growing teams</h3>
+        <p>Teach new hires what good looks like through the stories of your best people.</p>
+        <a class="textlink" href="story-vault.html">Story Vault &rarr;</a>
       </div>
     </div>
   </div>
 </section>
 
-<section>
+<section class="panel">
   <div class="wrap">
-    <h2>What the year looks like</h2>
-    <p class="lede">Two premieres. Each one has a date and an audience.</p>
-    <ul class="year">
-      <li><span class="when">Month 2</span><span class="what"><strong>The documentary premieres.</strong> Your pick: the person you named.</span></li>
-      <li><span class="when">Month 8</span><span class="what"><strong>One call, fifteen minutes.</strong> You give me a date and a name.</span></li>
-      <li><span class="when">Month 9</span><span class="what"><strong>The Day of Honor, filmed as it happens.</strong> The second premiere.</span></li>
-      <li><span class="when">Throughout</span><span class="what"><strong>Photographs</strong> for your site, your socials, and headshots.</span></li>
-      <li><span class="when">At close</span><span class="what"><strong>The printed book.</strong></span></li>
-    </ul>
-    <p class="tease">There&rsquo;s one more film in this. We don&rsquo;t describe it here, and we don&rsquo;t describe it to you either. You&rsquo;ll see it at the second premiere.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>The Day of Honor</h2>
-    <p style="margin:0; color:var(--muted); font-size:15.5px">One call, fifteen minutes, around month eight. You give me a date and a name. No committee, no planning sessions, no approval rounds. I show up and film what happens.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>How the story gets found</h2>
-    <div class="steps">
-      <div class="step"><h3>You name them</h3><p>You already know who. Everyone does.</p></div>
-      <div class="step"><h3>I listen</h3><p>The part nobody pays for and everything depends on.</p></div>
-      <div class="step"><h3>One day filming</h3><p>Their corner, their shift, their people.</p></div>
-      <div class="step"><h3>You share it</h3><p>Then other people share it, which is the whole point.</p></div>
+    <p class="eyebrow">How it works</p>
+    <h2>Four steps, and only one of them is homework for you.</h2>
+    <div class="grid four" style="margin-top:28px">
+      <div class="step"><div class="num">1</div><h3>You name them</h3><p>The person whose story matters. You already know who. Everyone does.</p></div>
+      <div class="step"><div class="num">2</div><h3>I listen first</h3><p>Before any camera comes out, so nothing on screen feels staged.</p></div>
+      <div class="step"><div class="num">3</div><h3>One day of filming</h3><p>Their corner, their shift, their people.</p></div>
+      <div class="step"><div class="num">4</div><h3>You share it</h3><p>And I set it up to keep working long after the premiere.</p></div>
     </div>
   </div>
 </section>
 
-<!-- Anchor quote held. See inbox/2026-09-18-homepage-rebuild.md. -->
-
-<section class="bio">
-  <div class="wrap">
-    <p>Seven years at UT Permian Basin, most recently as digital officer. <!-- bio sentence held, see inbox --> Work for the Education Partnership of the Permian Basin and nonprofits across West Texas. I made institutional media from the inside, which means I know who has to defend it and what it has to survive.</p>
+<section>
+  <div class="wrap grid two" style="align-items:center">
+    <div>
+      <p class="eyebrow">The person behind the camera</p>
+      <h2>The check clears. The story stays.</h2>
+      <p class="muted">Seven years at UT Permian Basin, most recently as digital officer. Before that, years behind the camera at KOSA-TV, CBS 7, in Odessa. Work for the Education Partnership of the Permian Basin and nonprofits across West Texas. I made institutional media from the inside, which means I know who has to defend it and what it has to survive.</p>
+      <p><a class="textlink" href="about.html">More about me &rarr;</a></p>
+    </div>
+    <div class="photo-slot">Photo of Abraham on location in Midland goes here <mark class="todo">[send a photo]</mark></div>
   </div>
 </section>
 
-<!-- RISK REVERSAL — HELD.
-     The money-back guarantee is not published here on purpose. Add it once a
-     commissioned-work contract exists. -->
-
-<section class="close">
-  <div class="wrap">
-    <h2>Who&rsquo;s the person everyone knows<br>and nobody&rsquo;s asked?</h2>
-    <p>Tell me about them. Fifteen minutes.</p>
-    <a class="btn" href="contact.html">Start a conversation</a>
+<section class="dark">
+  <div class="wrap center read" style="text-align:center">
+    <p class="eyebrow">Your turn</p>
+    <h2>Who&rsquo;s the person everyone knows and nobody&rsquo;s asked?</h2>
+    <p class="lede">Tell me about them. Fifteen minutes on the phone is enough to start.</p>
+    <div class="actions" style="justify-content:center">
+      <a class="btn primary" href="contact.html">Start a conversation</a>
+    </div>
   </div>
 </section>
-
-<footer>
+</main>
+<footer class="site-foot">
   <div class="wrap">
-    <span>Abraham Franco &middot; Midland, Texas</span>
-    <span><a href="licensing.html">License The Blessed Corner</a></span>
+    <div class="nap">
+      <p><strong>Abraham Franco</strong> &middot; Documentary filmmaker &middot; Midland, Texas<br>
+      <a href="tel:+14322348828">(432) 234-8828</a> &middot; <a href="mailto:info@abrahamfranco.com">info@abrahamfranco.com</a><br>
+      Serving Midland, Odessa and the Permian Basin.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="blessed-corner.html">The Blessed Corner</a>
+      <a href="stories.html">Stories</a>
+      <a href="customer-story-films.html">Business Films</a>
+      <a href="nonprofit-school-films.html">Nonprofits &amp; Schools</a>
+      <a href="story-vault.html">Story Vault</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
   </div>
 </footer>
-
 </body>
 </html>
